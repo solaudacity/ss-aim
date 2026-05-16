@@ -1,0 +1,33 @@
+{
+  "oshiCatch": {
+    "normal": 10,
+    "rare": 30,
+    "antiHit": -20,
+    "dailyCap": 500,
+    "playLimit": 3,
+    "playSeconds": 60,
+    "speedMultAt30s": 1.3,
+    "speedMultAt45s": 1.5
+  },
+  "rhythm": {
+    "perfect": 5,
+    "good": 2,
+    "miss": 0,
+    "multEasy": 1.0,
+    "multNormal": 1.5,
+    "multHard": 2.0,
+    "fullCombo": 100,
+    "perfectWindowMs": 50,
+    "goodWindowMs": 120
+  },
+  "puzzle": {
+    "blockPlace": 10,
+    "lineClear": 50,
+    "perfectFill": 100,
+    "dailyCap": 0,
+    "playSeconds": 60,
+    "playLimit": 3,
+    "boardCols": 6,
+    "boardRows": 8
+  }
+}

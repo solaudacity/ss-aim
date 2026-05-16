@@ -1,0 +1,31 @@
+name: vtuber_minigames
+description: VTuber事務所アプリ ミニゲーム機能 (Flutter + Flame)
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+  flutter: ">=3.19.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flame: ^1.18.0
+  flame_audio: ^2.10.4
+  flutter_riverpod: ^2.5.1
+  shared_preferences: ^2.2.3
+  share_plus: ^9.0.0
+  http: ^1.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/config/
+    - assets/charts/
+    - assets/audio/
+    - assets/images/
